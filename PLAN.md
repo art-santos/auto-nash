@@ -106,3 +106,7 @@
 *   **6.4: Interruption Handling**
     *   Wrap the `while True:` loop in a `try / except KeyboardInterrupt:`.
     *   On `Ctrl+C`, print a graceful exit summary showing the best TSV entry found so far.
+## **Known Limitations: The Incredible Threat (Subgame Perfection)**
+**Note:** As established during the architectural roundtable, this system evaluates policies using standard Nash Equilibrium (NE) Exploitability provided by OpenSpiel. 
+It does *not* calculate Subgame Perfect Equilibrium (SPE). This means the LLM may discover policies that rely on "incredible threats" (irrational behaviors in subgames that are never reached during standard evaluation). 
+While the Lean proof mathematically guarantees an NE, applying SPE verification would require evaluating exploitability from every possible mid-game node, which is computationally intractable for the V1 Autoresearch loop. We accept this limitation for the prototype to ensure rapid iteration speed.
