@@ -44,16 +44,17 @@
     *   Initialize `asteval.Interpreter()`.
     *   Explicitly strip out `open`, `__import__`, `eval`, `exec`.
     *   Inject strictly necessary tools: the `math` module, `numpy`, and the OpenSpiel `state` object.
-*   **3.2: Dynamic Pydantic Schema Injection**
+*   **3.2: Dynamic Pydantic Schema Injection (Separation of Logic & Distribution)**
     *   Plan `get_game_schema(game_name)`.
-    *   Dynamically generate a Pydantic `BaseModel` requiring the LLM to output an `ExperimentConfig` containing `description: str` and `code: str`. The `code` must define a function `evaluate_state(state)` that returns a heuristic value or pruning decision.
+    *   Dynamically generate a Pydantic `BaseModel` requiring an `ExperimentConfig` with `description: str` and `code: str`. 
+    *   **Crucial Rule (White-Box):** The `code` must define `evaluate_state(state)` returning an AlphaZero-style tuple `(value_estimate, action_priors)`. The LLM uses readable Python to filter/bias the legal actions (the Support), while OpenSpiel's MCTS computes the exact floating-point mixed probabilities (the Distribution) over that restricted support.
 *   **3.3: 1-Step Dry Run Validation**
     *   Plan `dry_run(code_string)`: Initialize a game state. Step through exactly one random trajectory using the AST-evaluated heuristic function.
     *   Catch `RuntimeError`, `NameError`, or `asteval` exceptions.
-*   **3.4: Guided Monte Carlo Evaluation Pipeline**
-    *   Use OpenSpiel's native solvers (e.g., Monte Carlo Tree Search or Fictitious Play) as the core mathematical engine.
-    *   Inject the LLM's AST-evaluated `evaluate_state(state)` heuristic into the OpenSpiel solver to prune the search tree and guide the simulation.
-    *   Run the guided solver to convergence and calculate the resulting exploitability to score the LLM's intuition. If exploitability is ≤ 0.001 (an ε-Nash Equilibrium), flag as `NASH_FOUND`.
+*   **3.4: Guided Monte Carlo Evaluation Pipeline (Decaying Prior & PSRO)**
+    *   **The Decaying Prior:** Inject the LLM's AST-evaluated `evaluate_state(state)` heuristic into the OpenSpiel MCTS solver. Apply a mathematical decay function to the LLM's `value_estimate` as node visit counts increase, ensuring true empirical simulation overrides bad LLM intuition (preventing "Negative Transfer").
+    *   **PSRO Meta-Game:** For general-sum games, orchestrate Policy-Space Response Oracles to build an empirical meta-game, bypassing infinite cyclic traps.
+    *   **The Abstraction ε-Floor:** Run the solver to convergence and calculate exploitability. If the LLM utilized lossy state abstraction, dynamically accept a higher ε threshold (Bounded Rationality). If exploitability is ≤ ε (e.g. 0.001), flag as `NASH_FOUND`.
 
 ## **Phase 4: The Git-Backed Orchestrator**
 **Objective:** Route execution, handle the Commit-and-Run loop, and perform rollbacks.
@@ -116,3 +117,6 @@ While the Lean proof mathematically guarantees an NE, applying SPE verification 
 ## **Known Limitations: Computational Intractability & ε-Nash Equilibria**
 **Note:** As proved by Daskalakis et al., finding an exact Nash Equilibrium (a fixed point) is computationally intractable (PPAD-complete) for general games, and computers suffer from floating-point arithmetic imprecision. 
 While the Lean proof mathematically guarantees an equilibrium at exactly `0.0`, the runtime engine accepts an **ε-Nash Equilibrium** (Exploitability ≤ 0.001) as a successful termination condition. This prevents the autonomous loop from running infinitely due to microscopic floating-point rounding errors when it has practically reached the fixed point.
+
+## **Known Limitations: State Abstraction Bounded Rationality**
+**Note:** If the LLM generates lossy state abstractions to shrink the game tree (e.g., grouping $1001 and $9999 as identical states), the resulting policy is mathematically capped in its precision. Exact exploitability will never reach `0.0` in the real, unabstracted game. The engine dynamically raises the $\epsilon$-Nash threshold to accommodate this bounded rationality, accepting a highly interpretable, approximate equilibrium over an intractable exact one.
