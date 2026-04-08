@@ -3,7 +3,7 @@
 This directory contains the formal mathematical proof of the Open Nash architecture, written and verified in Lean 4. 
 
 ## Abstract
-Open Nash uses Large Language Models (LLMs) to generate heuristic pruning functions, guiding Monte Carlo Tree Search (MCTS) algorithms to find optimal game theory policies. Because LLM heuristics are inherently empirical and unprovable, the system relies on a two-stage evaluation pipeline. This document provides the formal proof that if the second stage (OpenSpiel's Exact Exploitability metric) evaluates to `0.0` (or practically to an $\epsilon$-Nash Equilibrium in computation), the generated policy is mathematically guaranteed to be a Nash Equilibrium, even for fully asymmetric, general-sum games.
+Open Nash uses Large Language Models (LLMs) to generate heuristic pruning functions, guiding Monte Carlo Tree Search (MCTS) algorithms to find optimal game theory policies in **finite, discrete** game spaces. Because LLM heuristics are inherently empirical and unprovable, the system relies on a two-stage evaluation pipeline. This document provides the formal proof that if the second stage (OpenSpiel's Exact Exploitability metric) evaluates to `0.0` (or practically to an $\epsilon$-Nash Equilibrium in computation), the generated policy is mathematically guaranteed to be a Nash Equilibrium, even for fully asymmetric, general-sum finite games. Continuous action games are excluded from this proof to guarantee exact traversability.
 
 ## 1. Mathematical Notation Guide
 

@@ -13,8 +13,9 @@
         *   `google-genai` (Gemini SDK).
         *   `pydantic>=2.0` (Strict output validation).
         *   `asteval` (Safe AST execution for heuristics).
+        *   `numpy` (Matrix operations).
         *   `rich` (Terminal logging).
-        *   *(Note: SQLite and TinyDB are removed. We will use the built-in `csv` module for TSV parsing).*
+        *   *(Note: SciPy is explicitly removed to restrict V1 to discrete game trees. SQLite/TinyDB are removed in favor of TSV).*
 *   **1.4: Directory & File Scaffolding**
     *   Plan `engine/` directory.
     *   Plan `engine/__init__.py`, `engine/evaluator.py`, `engine/orchestrator.py`, `engine/llm.py`.
@@ -37,8 +38,8 @@
     *   Write `git_commit(description)`: Executes `git add algorithms.py && git commit -m "Experiment: {description}"`. Returns the short hash.
     *   Write `git_reset()`: Executes `git reset --hard HEAD~1` to instantly revert bad code.
 
-## **Phase 3: Mathematical Engine (MCTS & Von Neumann Heuristics)**
-**Objective:** Safely execute LLM-generated heuristic pruning functions to guide OpenSpiel's native mathematical solvers (MCTS/Fictitious Play).
+## **Phase 3: Mathematical Engine (Discrete Trees & MCTS)**
+**Objective:** Safely execute LLM-generated heuristic pruning functions to guide OpenSpiel's native mathematical solvers for discrete, finite games (MCTS/Fictitious Play). Continuous action spaces (calculus) are explicitly excluded from V1 to unify the architecture.
 *   **3.1: The AST Sandbox (`engine/evaluator.py`)**
     *   Initialize `asteval.Interpreter()`.
     *   Explicitly strip out `open`, `__import__`, `eval`, `exec`.

@@ -1,7 +1,6 @@
 open_spiel
 google-genai
 pydantic>=2.0
-scipy
 numpy
 asteval
 rich
