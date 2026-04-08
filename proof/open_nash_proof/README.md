@@ -19,7 +19,16 @@ To ensure this proof is accessible to engineers and researchers outside of pure 
 *   **$\mathbb{R}$ (Real Numbers):** The mathematical set of real numbers (e.g., `-1.5`, `0.0`, `10.2`), which represents continuous expected utility values.
 *   **$\epsilon$ (Epsilon):** A strictly positive, tiny mathematical threshold (e.g., `0.001`). Because computing exact fixed-points is PPAD-complete and subject to floating-point rounding errors on a computer, the computational engine considers an exploitability of $\le \epsilon$ a successful **$\epsilon$-Nash Equilibrium**.
 
+
+### 1.4 General-Sum Convergence and Meta-Game Collapse
+In general-sum games (like the Iterated Prisoner's Dilemma), traditional algorithms like Fictitious Play often fail to converge, instead cycling infinitely (e.g., Shapley's Polygon). To guarantee convergence, Open Nash utilizes **Policy-Space Response Oracles (PSRO)**. 
+
+PSRO constructs an empirical "Meta-Game" matrix by iteratively adding new LLM-generated counter-strategies (Oracles). The solution to this Meta-Game is a probability distribution over multiple mixed policies. 
+
+**Mathematical Compatibility:** According to Kuhn's Theorem (1953), any probability distribution over mixed policies in a game of perfect recall can be mathematically collapsed into a single, equivalent **Behavioral Strategy** ($\pi_i$). When PSRO terminates, the Engine collapses the Meta-Nash equilibrium into a single policy profile $(\pi_1, \pi_2)$. Therefore, the formal Lean 4 verification of $e(\pi)$ seamlessly applies to the final PSRO output without requiring a specialized Meta-Game proof.
+
 ---
+
 
 ## 2. Mathematical Formulation
 
