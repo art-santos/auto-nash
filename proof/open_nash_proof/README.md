@@ -58,7 +58,22 @@ It is critical to distinguish between the search phase (which uses approximation
 
 ---
 
-## 4. Step-by-Step Lean 4 Formalization
+## 4. The Theorem and its Corollaries
+
+### 4.1 The Open Nash Theorem
+**Theorem:** If the exact exploitability metric evaluates to exactly `0.0`, the generated mixed policy profile is mathematically guaranteed to be a Nash Equilibrium.
+
+### 4.2 Core Lemma (Existence)
+Our proof relies on the foundational **Nash Existence Theorem (1950)**, which mathematically guarantees that every finite game has at least one Nash Equilibrium in mixed strategies (using Brouwer's Fixed-Point Theorem). 
+By defining our search space $\Pi$ strictly as **Mixed Policies**, we guarantee that an equilibrium $e(\pi) = 0.0$ always physically exists to be found, even if pure deterministic strategies fail.
+
+### 4.3 Corollary 1 (The Decoupling of Search and Verification)
+Because the Exploitability metric perfectly defines an equilibrium, any heuristic search method—whether it is an LLM, a genetic algorithm, or random guessing—that yields an exact exploitability of `0.0` is mathematically validated. 
+**Conclusion:** The rigor of the Open Nash architecture relies entirely on the verification engine (Stage 2), rendering the unprovable, empirical nature of the LLM's search phase (Stage 1) mathematically irrelevant to the final proof of correctness.
+
+---
+
+## 5. Step-by-Step Lean 4 Formalization
 
 The file `OpenNashProof/OpenNash.lean` translates the mathematics above into verified type theory.
 
@@ -70,7 +85,7 @@ Because Lean successfully compiles this sequence with `No goals`, the theorem is
 
 ---
 
-## 5. Local Verification Guide
+## 6. Local Verification Guide
 
 To compile and verify this proof locally:
 
