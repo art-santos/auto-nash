@@ -1,0 +1,108 @@
+# 📋 Open Nash: Hyper-Detailed Autoresearch Blueprint (Version 4)
+
+## **Phase 1: Environment, Git & Scaffolding**
+**Objective:** Establish a sandboxed execution environment and initialize the Git state manager.
+*   **1.1: Virtual Environment Creation**
+    *   Plan command: `python3.10 -m venv venv`.
+*   **1.2: Git Initialization (Crucial for State)**
+    *   Plan command: `git init`.
+    *   Plan `.gitignore` generation (exclude `venv/`, `__pycache__/`, but track `algorithms.py`).
+*   **1.3: Dependency Declaration (`requirements.txt`)**
+    *   Plan exact packages:
+        *   `open_spiel` (Game theory engine).
+        *   `google-genai` (Gemini SDK).
+        *   `pydantic>=2.0` (Strict output validation).
+        *   `asteval` (Safe AST execution for heuristics).
+        *   `rich` (Terminal logging).
+        *   *(Note: SQLite and TinyDB are removed. We will use the built-in `csv` module for TSV parsing).*
+*   **1.4: Directory & File Scaffolding**
+    *   Plan `engine/` directory.
+    *   Plan `engine/__init__.py`, `engine/evaluator.py`, `engine/orchestrator.py`, `engine/llm.py`.
+    *   Plan `main.py` (Entry point).
+    *   Plan `algorithms.py` (The Git-tracked target file the LLM edits).
+    *   Plan `results.tsv` (The data dashboard).
+
+## **Phase 2: The TSV Dashboard & Git State Management**
+**Objective:** Manage state cleanly using filesystem tools rather than heavy databases, ensuring context windows stay small.
+*   **2.1: TSV Initialization (`engine/orchestrator.py`)**
+    *   If `results.tsv` does not exist, initialize it with headers:
+        `commit_hash \t exploitability \t status \t description`
+*   **2.2: Context Window Filter (Top K + Recent N)**
+    *   Plan `get_context_dashboard()` function using Python's `csv` module.
+    *   Read `results.tsv`.
+    *   *Top 5:* Filter rows where `status == "keep"`, sort by `exploitability` ASC, take top 5.
+    *   *Recent 10:* Take the last 10 rows of the file regardless of status.
+    *   Format these extracted rows into a dense Markdown table string (e.g., `| Hash | Score | Status | Desc |`) to inject into the LLM prompt.
+*   **2.3: Git Wrapper Functions**
+    *   Write `git_commit(description)`: Executes `git add algorithms.py && git commit -m "Experiment: {description}"`. Returns the short hash.
+    *   Write `git_reset()`: Executes `git reset --hard HEAD~1` to instantly revert bad code.
+
+## **Phase 3: Mathematical Engine (MCTS & Von Neumann Heuristics)**
+**Objective:** Safely execute LLM-generated heuristic pruning functions to guide OpenSpiel's native mathematical solvers (MCTS/Fictitious Play).
+*   **3.1: The AST Sandbox (`engine/evaluator.py`)**
+    *   Initialize `asteval.Interpreter()`.
+    *   Explicitly strip out `open`, `__import__`, `eval`, `exec`.
+    *   Inject strictly necessary tools: the `math` module, `numpy`, and the OpenSpiel `state` object.
+*   **3.2: Dynamic Pydantic Schema Injection**
+    *   Plan `get_game_schema(game_name)`.
+    *   Dynamically generate a Pydantic `BaseModel` requiring the LLM to output an `ExperimentConfig` containing `description: str` and `code: str`. The `code` must define a function `evaluate_state(state)` that returns a heuristic value or pruning decision.
+*   **3.3: 1-Step Dry Run Validation**
+    *   Plan `dry_run(code_string)`: Initialize a game state. Step through exactly one random trajectory using the AST-evaluated heuristic function.
+    *   Catch `RuntimeError`, `NameError`, or `asteval` exceptions.
+*   **3.4: Guided Monte Carlo Evaluation Pipeline**
+    *   Use OpenSpiel's native solvers (e.g., Monte Carlo Tree Search or Fictitious Play) as the core mathematical engine.
+    *   Inject the LLM's AST-evaluated `evaluate_state(state)` heuristic into the OpenSpiel solver to prune the search tree and guide the simulation.
+    *   Run the guided solver to convergence and calculate the resulting exploitability to score the LLM's intuition.
+
+## **Phase 4: The Git-Backed Orchestrator**
+**Objective:** Route execution, handle the Commit-and-Run loop, and perform rollbacks.
+*   **4.1: Code Application (`engine/orchestrator.py`)**
+    *   Receive the validated Pydantic model from the LLM.
+    *   Overwrite `algorithms.py` entirely with `model.code`.
+*   **4.2: The Commit-and-Run Protocol**
+    *   Call `git_commit(model.description)`.
+    *   Pass the code to Phase 3 (`evaluator.py`).
+*   **4.3: The Git Rollback & TSV Logging**
+    *   *If New Score < Best Score:*
+        *   Append to `results.tsv`: `{hash} \t {score} \t keep \t {description}`.
+        *   Update internal `best_score`.
+    *   *If New Score >= Best Score (or Dry Run crash):*
+        *   Append to `results.tsv`: `{hash} \t {score} \t discard \t {description}`.
+        *   Call `git_reset()` to instantly restore `algorithms.py` to the previous commit.
+
+## **Phase 5: LLM Integration (The "Infinite" Meta-Programmer)**
+**Objective:** Prompt Gemini to autonomously read the TSV, invent heuristics, and never stop until interrupted.
+*   **5.1: API Initialization (`engine/llm.py`)**
+    *   Initialize `google.genai.Client()`.
+*   **5.2: Master Prompt Assembly**
+    *   *System Instructions:* "You are an autonomous Game Theory Researcher."
+    *   *The Infinite Clause:* "NEVER STOP. Do not pause to ask the human. The human might be asleep. The loop runs until interrupted. Iterate infinitely."
+    *   *Context Dashboard:* Inject the Markdown table generated in Step 2.2.
+    *   *Instruction:* "Analyze the dashboard. Output a JSON configuration defining the heuristic math code to minimize Exploitability."
+*   **5.3: Structured Output Enforcement**
+    *   Pass the dynamically generated Pydantic schema (from Step 3.2) to the Gemini API call to guarantee parseable JSON.
+*   **5.4: Recursive Error Feedback Loop**
+    *   Wrap execution in `try/except`.
+    *   Catch `pydantic.ValidationError`, `asteval` crashes, or OpenSpiel `SpielError`.
+    *   Append traceback to prompt -> Reprompt LLM (max 3 times).
+    *   If 3 consecutive failures: return a `crash` flag to the Orchestrator (triggering a Git reset).
+
+## **Phase 6: End-to-End Main Loop (`main.py`)**
+**Objective:** The singular entry point that wires all components into the autonomous infinite loop.
+*   **6.1: Component Initialization**
+    *   Load TSV, define `best_score`. Instantiate `LLMClient` and `Orchestrator`.
+*   **6.2: The Autonomous `while True:` Loop**
+    *   Step 1: Fetch TSV Context Dashboard.
+    *   Step 2: Generate LLM Config (Phase 5).
+    *   Step 3: Overwrite file & Git Commit (Phase 4).
+    *   Step 4: Execute Dry Run -> Two-Stage Evaluation (Phase 3).
+    *   Step 5: Log to TSV.
+    *   Step 6: Git Reset (if discarded).
+*   **6.3: Terminal Logging Setup (`rich`)**
+    *   Print live, color-coded updates:
+        *   `[CYAN] Iteration 45: LLM generating...`
+        *   `[YELLOW] Stage 1 Eval: Approx Exploitability = 0.45`
+        *   `[RED] Discarded & Reset. (Did not beat 0.3)`
+*   **6.4: Interruption Handling**
+    *   Wrap the `while True:` loop in a `try / except KeyboardInterrupt:`.
+    *   On `Ctrl+C`, print a graceful exit summary showing the best TSV entry found so far.
