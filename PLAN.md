@@ -43,7 +43,8 @@
 *   **3.1: The AST Sandbox (`engine/evaluator.py`)**
     *   Initialize `asteval.Interpreter()`.
     *   Explicitly strip out `open`, `__import__`, `eval`, `exec`.
-    *   Inject strictly necessary tools: the `math` module, `numpy`, and the OpenSpiel `state` object.
+    *   Inject strictly necessary tools: the `math` module, `numpy`.
+    *   **Semantic State Dictionaries (Overcoming Tensor Opacity):** The AST Sandbox is strictly forbidden from passing raw OpenSpiel float tensors to the LLM's heuristic function, as this destroys white-box interpretability. The Engine must intercept the `state`, parse it using the game's specific rules, and convert it into a human-readable Python dictionary (e.g., `{"current_round": 3, "opponent_history": ["C", "D", "C"]}`). This semantic dictionary is what gets passed to the LLM.
 *   **3.2: Dynamic Pydantic Schema Injection (Separation of Logic & Distribution)**
     *   Plan `get_game_schema(game_name)`.
     *   Dynamically generate a Pydantic `BaseModel` requiring an `ExperimentConfig` with `description: str` and `code: str`. 
@@ -80,7 +81,8 @@
     *   *System Instructions:* "You are an autonomous Game Theory Researcher."
     *   *The Infinite Clause:* "NEVER STOP. Do not pause to ask the human. The human might be asleep. The loop runs until interrupted. Iterate infinitely."
     *   *Context Dashboard:* Inject the Markdown table generated in Step 2.2.
-    *   *Instruction:* "Analyze the dashboard. Output a JSON configuration defining the heuristic math code to minimize Exploitability."
+    *   *Meta-Nash Target Prompting (For PSRO Games):* When running PSRO for general-sum games, calculate the current empirical Meta-Nash distribution and translate it into a natural language target (e.g., *"Current Meta-Game Target: Defeat an opponent playing Policy A 70% of the time and Policy B 30% of the time"*).
+    *   *Instruction:* "Analyze the dashboard and the Meta-Game Target. Output a JSON configuration defining the heuristic math code to minimize Exploitability."
 *   **5.3: Structured Output Enforcement**
     *   Pass the dynamically generated Pydantic schema (from Step 3.2) to the Gemini API call to guarantee parseable JSON.
 *   **5.4: Recursive Error Feedback Loop**
