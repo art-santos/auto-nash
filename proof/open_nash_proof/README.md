@@ -5,18 +5,33 @@ This directory contains the formal mathematical proof of the Open Nash architect
 ## Abstract
 Open Nash uses Large Language Models (LLMs) to generate heuristic pruning functions, guiding Monte Carlo Tree Search (MCTS) algorithms to find optimal game theory policies. Because LLM heuristics are inherently empirical and unprovable, the system relies on a two-stage evaluation pipeline. This document provides the formal proof that if the second stage (OpenSpiel's Exact Exploitability metric) evaluates to `0.0`, the generated policy is mathematically guaranteed to be a Nash Equilibrium, even for fully asymmetric, general-sum games.
 
-## 1. Mathematical Formulation
+## 1. Mathematical Notation Guide
+
+To ensure this proof is accessible to engineers and researchers outside of pure game theory, here is a glossary of the mathematical variables and symbols used throughout the formulation:
+
+*   **$\pi$ (Pi):** A **Policy** or **Strategy**. Specifically, a Mixed Policy (a probability distribution over possible actions). In our code, this represents the LLM-generated heuristic or the agent's behavior.
+*   **$\Pi$ (Capital Pi):** The entire space (set) of all possible mixed policies for a given game.
+*   **$\pi_i$:** The specific policy currently being played by Player $i$ (e.g., $\pi_1$ for Player 1).
+*   **$\pi_{-i}$:** The policies being played by *everyone else except* Player $i$. In a 2-player game, $\pi_{-i}$ simply means the opponent's strategy.
+*   **$u_i$ (Utility):** The expected utility, payoff, or score for Player $i$. It evaluates the outcome when Player 1 plays $\pi_1$ and Player 2 plays $\pi_2$.
+*   **$BR_i$ (Best Response):** The absolute optimal counter-strategy for Player $i$ against the opponent's current strategy. It is the mathematical oracle that maximizes $u_i$.
+*   **$e(\pi)$ (Exploitability):** The mathematical sum of "regret" for all players. It calculates exactly how much utility the players are leaving on the table by *not* playing their exact Best Response.
+*   **$\mathbb{R}$ (Real Numbers):** The mathematical set of real numbers (e.g., `-1.5`, `0.0`, `10.2`), which represents continuous expected utility values.
+
+---
+
+## 2. Mathematical Formulation
 
 To construct the proof, we define the environment as a finite 2-player game.
 
-### 1.1 Mixed Strategies and Asymmetric Utility
+### 2.1 Mixed Strategies and Asymmetric Utility
 Let $\Pi$ represent the space of all **Mixed Policies** (probability distributions over pure strategies). By defining the space as mixed, we invoke John Nash's (and Brouwer's) theorems guaranteeing that an equilibrium point always exists.
 
 To properly model real-world, general-sum games (like the Prisoner's Dilemma or business competition), we must define distinct utility functions for each player.
 Let $u_1(\pi_1, \pi_2) \in \mathbb{R}$ represent the **Expected Utility** for Player 1.
 Let $u_2(\pi_1, \pi_2) \in \mathbb{R}$ represent the **Expected Utility** for Player 2.
 
-### 1.2 The Exact Best Response Oracles
+### 2.2 The Exact Best Response Oracles
 Let $BR_1(\pi_2)$ be the exact best response for Player 1, maximizing $u_1$.
 Let $BR_2(\pi_1)$ be the exact best response for Player 2, maximizing $u_2$.
 
@@ -24,13 +39,13 @@ Let $BR_2(\pi_1)$ be the exact best response for Player 2, maximizing $u_2$.
 $$ u_1(BR_1(\pi_2), \pi_2) - u_1(\pi_1, \pi_2) \ge 0 $$
 $$ u_2(\pi_1, BR_2(\pi_1)) - u_2(\pi_1, \pi_2) \ge 0 $$
 
-### 1.3 Exploitability
+### 2.3 Exploitability
 Exploitability $e(\pi)$ is defined as the sum of "regret" for both players, independent of the game's symmetry:
 $$ e(\pi_1, \pi_2) = [u_1(BR_1(\pi_2), \pi_2) - u_1(\pi_1, \pi_2)] + [u_2(\pi_1, BR_2(\pi_1)) - u_2(\pi_1, \pi_2)] $$
 
 ---
 
-## 2. Theoretical Boundaries: Search vs. Verification
+## 3. Theoretical Boundaries: Search vs. Verification
 
 It is critical to distinguish between the search phase (which uses approximations) and the verification phase (which is formally proven).
 
@@ -43,7 +58,7 @@ It is critical to distinguish between the search phase (which uses approximation
 
 ---
 
-## 3. Step-by-Step Lean 4 Formalization
+## 4. Step-by-Step Lean 4 Formalization
 
 The file `OpenNashProof/OpenNash.lean` translates the mathematics above into verified type theory.
 
@@ -55,7 +70,7 @@ Because Lean successfully compiles this sequence with `No goals`, the theorem is
 
 ---
 
-## 4. Local Verification Guide
+## 5. Local Verification Guide
 
 To compile and verify this proof locally:
 
