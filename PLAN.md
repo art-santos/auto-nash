@@ -52,7 +52,7 @@
 *   **3.4: Guided Monte Carlo Evaluation Pipeline**
     *   Use OpenSpiel's native solvers (e.g., Monte Carlo Tree Search or Fictitious Play) as the core mathematical engine.
     *   Inject the LLM's AST-evaluated `evaluate_state(state)` heuristic into the OpenSpiel solver to prune the search tree and guide the simulation.
-    *   Run the guided solver to convergence and calculate the resulting exploitability to score the LLM's intuition.
+    *   Run the guided solver to convergence and calculate the resulting exploitability to score the LLM's intuition. If exploitability is ≤ 0.001 (an ε-Nash Equilibrium), flag as `NASH_FOUND`.
 
 ## **Phase 4: The Git-Backed Orchestrator**
 **Objective:** Route execution, handle the Commit-and-Run loop, and perform rollbacks.
@@ -103,10 +103,15 @@
         *   `[CYAN] Iteration 45: LLM generating...`
         *   `[YELLOW] Stage 1 Eval: Approx Exploitability = 0.45`
         *   `[RED] Discarded & Reset. (Did not beat 0.3)`
-*   **6.4: Interruption Handling**
+*   **6.4: Interruption Handling & Success Termination**
     *   Wrap the `while True:` loop in a `try / except KeyboardInterrupt:`.
     *   On `Ctrl+C`, print a graceful exit summary showing the best TSV entry found so far.
+    *   If `NASH_FOUND` is triggered (Exploitability ≤ 0.001), break the loop automatically and print a success banner.
 ## **Known Limitations: The Incredible Threat (Subgame Perfection)**
 **Note:** As established during the architectural roundtable, this system evaluates policies using standard Nash Equilibrium (NE) Exploitability provided by OpenSpiel. 
 It does *not* calculate Subgame Perfect Equilibrium (SPE). This means the LLM may discover policies that rely on "incredible threats" (irrational behaviors in subgames that are never reached during standard evaluation). 
 While the Lean proof mathematically guarantees an NE, applying SPE verification would require evaluating exploitability from every possible mid-game node, which is computationally intractable for the V1 Autoresearch loop. We accept this limitation for the prototype to ensure rapid iteration speed.
+
+## **Known Limitations: Computational Intractability & ε-Nash Equilibria**
+**Note:** As proved by Daskalakis et al., finding an exact Nash Equilibrium (a fixed point) is computationally intractable (PPAD-complete) for general games, and computers suffer from floating-point arithmetic imprecision. 
+While the Lean proof mathematically guarantees an equilibrium at exactly `0.0`, the runtime engine accepts an **ε-Nash Equilibrium** (Exploitability ≤ 0.001) as a successful termination condition. This prevents the autonomous loop from running infinitely due to microscopic floating-point rounding errors when it has practically reached the fixed point.

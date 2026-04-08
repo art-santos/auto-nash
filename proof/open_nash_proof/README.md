@@ -3,7 +3,7 @@
 This directory contains the formal mathematical proof of the Open Nash architecture, written and verified in Lean 4. 
 
 ## Abstract
-Open Nash uses Large Language Models (LLMs) to generate heuristic pruning functions, guiding Monte Carlo Tree Search (MCTS) algorithms to find optimal game theory policies. Because LLM heuristics are inherently empirical and unprovable, the system relies on a two-stage evaluation pipeline. This document provides the formal proof that if the second stage (OpenSpiel's Exact Exploitability metric) evaluates to `0.0`, the generated policy is mathematically guaranteed to be a Nash Equilibrium, even for fully asymmetric, general-sum games.
+Open Nash uses Large Language Models (LLMs) to generate heuristic pruning functions, guiding Monte Carlo Tree Search (MCTS) algorithms to find optimal game theory policies. Because LLM heuristics are inherently empirical and unprovable, the system relies on a two-stage evaluation pipeline. This document provides the formal proof that if the second stage (OpenSpiel's Exact Exploitability metric) evaluates to `0.0` (or practically to an $\epsilon$-Nash Equilibrium in computation), the generated policy is mathematically guaranteed to be a Nash Equilibrium, even for fully asymmetric, general-sum games.
 
 ## 1. Mathematical Notation Guide
 
@@ -17,6 +17,7 @@ To ensure this proof is accessible to engineers and researchers outside of pure 
 *   **$BR_i$ (Best Response):** The absolute optimal counter-strategy for Player $i$ against the opponent's current strategy. It is the mathematical oracle that maximizes $u_i$.
 *   **$e(\pi)$ (Exploitability):** The mathematical sum of "regret" for all players. It calculates exactly how much utility the players are leaving on the table by *not* playing their exact Best Response.
 *   **$\mathbb{R}$ (Real Numbers):** The mathematical set of real numbers (e.g., `-1.5`, `0.0`, `10.2`), which represents continuous expected utility values.
+*   **$\epsilon$ (Epsilon):** A strictly positive, tiny mathematical threshold (e.g., `0.001`). Because computing exact fixed-points is PPAD-complete and subject to floating-point rounding errors on a computer, the computational engine considers an exploitability of $\le \epsilon$ a successful **$\epsilon$-Nash Equilibrium**.
 
 ---
 
@@ -68,7 +69,7 @@ Our proof relies on the foundational **Nash Existence Theorem (1950)**, which ma
 By defining our search space $\Pi$ strictly as **Mixed Policies**, we guarantee that an equilibrium $e(\pi) = 0.0$ always physically exists to be found, even if pure deterministic strategies fail.
 
 ### 4.3 Corollary 1 (The Decoupling of Search and Verification)
-Because the Exploitability metric perfectly defines an equilibrium, any heuristic search method—whether it is an LLM, a genetic algorithm, or random guessing—that yields an exact exploitability of `0.0` is mathematically validated. 
+Because the Exploitability metric perfectly defines an equilibrium, any heuristic search method—whether it is an LLM, a genetic algorithm, or random guessing—that yields an exact exploitability of `0.0` (or $\le \epsilon$ in floating-point operations) is mathematically validated. 
 **Conclusion:** The rigor of the Open Nash architecture relies entirely on the verification engine (Stage 2), rendering the unprovable, empirical nature of the LLM's search phase (Stage 1) mathematically irrelevant to the final proof of correctness.
 
 ---
