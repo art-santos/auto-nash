@@ -73,23 +73,21 @@
         *   Append to `results.tsv`: `{hash} \t {score} \t discard \t {description}`.
         *   Call `git_reset()` to instantly restore `algorithms.py` to the previous commit.
 
-## **Phase 5: LLM Integration (The "Infinite" Meta-Programmer)**
-**Objective:** Prompt Gemini to autonomously read the TSV, invent heuristics, and never stop until interrupted.
+## **Phase 5: LLM Integration (The Ralph Wiggum Loop)**
+**Objective:** Adopt the **Ralph Wiggum** philosophy. The LLM is a completely stateless agent that receives the exact same prompt every iteration. It does not converse. It observes the environment (TSV, Git, Code), makes changes, and loops until it outputs a specific promise token.
 *   **5.1: API Initialization (`engine/llm.py`)**
     *   Initialize `google.genai.Client()`.
-*   **5.2: Master Prompt Assembly**
-    *   *System Instructions:* "You are an autonomous Game Theory Researcher."
-    *   *The Infinite Clause:* "NEVER STOP. Do not pause to ask the human. The human might be asleep. The loop runs until interrupted. Iterate infinitely."
-    *   *Context Dashboard:* Inject the Markdown table generated in Step 2.2.
-    *   *Meta-Nash Target Prompting (For PSRO Games):* When running PSRO for general-sum games, calculate the current empirical Meta-Nash distribution and translate it into a natural language target (e.g., *"Current Meta-Game Target: Defeat an opponent playing Policy A 70% of the time and Policy B 30% of the time"*).
-    *   *Instruction:* "Analyze the dashboard and the Meta-Game Target. Output a JSON configuration defining the heuristic math code to minimize Exploitability."
+*   **5.2: The Stateless Master Prompt**
+    *   *System Instructions:* "You are an autonomous Game Theory Researcher operating in a Ralph Wiggum loop."
+    *   *The Promise Clause:* "You will be continually invoked until the exploitability reaches ≤ 0.001. When you mathematically verify this, output exactly `<promise>NASH_FOUND</promise>`. Otherwise, output your updated code."
+    *   *Context Dashboard (The Environment):* Inject the TSV Markdown table. This is the LLM's *only* memory of past iterations.
+    *   *Meta-Nash Target Prompting (For PSRO Games):* Inject the current empirical Meta-Nash target.
+    *   *Instruction:* "Read the environment state. Output a JSON configuration defining the heuristic math code to minimize Exploitability."
 *   **5.3: Structured Output Enforcement**
     *   Pass the dynamically generated Pydantic schema (from Step 3.2) to the Gemini API call to guarantee parseable JSON.
-*   **5.4: Recursive Error Feedback Loop**
-    *   Wrap execution in `try/except`.
-    *   Catch `pydantic.ValidationError`, `asteval` crashes, or OpenSpiel `SpielError`.
-    *   Append traceback to prompt -> Reprompt LLM (max 3 times).
-    *   If 3 consecutive failures: return a `crash` flag to the Orchestrator (triggering a Git reset).
+*   **5.4: Ralph-Style Error Handling (State-Driven)**
+    *   Instead of a conversational "retry" prompt, errors (`asteval` crashes, Pydantic validation) are written directly to `results.tsv` as a `crash` status with the traceback.
+    *   The LLM wakes up fresh in the next iteration, reads the TSV, sees its previous commit crashed with a specific traceback, and autonomously self-corrects based on the environment state.
 
 ## **Phase 6: End-to-End Main Loop (`main.py`)**
 **Objective:** The singular entry point that wires all components into the autonomous infinite loop.
@@ -107,10 +105,10 @@
         *   `[CYAN] Iteration 45: LLM generating...`
         *   `[YELLOW] Stage 1 Eval: Approx Exploitability = 0.45`
         *   `[RED] Discarded & Reset. (Did not beat 0.3)`
-*   **6.4: Interruption Handling & Success Termination**
+*   **6.4: Ralph Loop Termination & Interruption**
     *   Wrap the `while True:` loop in a `try / except KeyboardInterrupt:`.
     *   On `Ctrl+C`, print a graceful exit summary showing the best TSV entry found so far.
-    *   If `NASH_FOUND` is triggered (Exploitability ≤ 0.001), break the loop automatically and print a success banner.
+    *   If the LLM outputs `<promise>NASH_FOUND</promise>` (verified by the Engine hitting Exploitability ≤ 0.001), break the Ralph loop automatically and print a success banner.
 ## **Known Limitations: The Incredible Threat (Subgame Perfection)**
 **Note:** As established during the architectural roundtable, this system evaluates policies using standard Nash Equilibrium (NE) Exploitability provided by OpenSpiel. 
 It does *not* calculate Subgame Perfect Equilibrium (SPE). This means the LLM may discover policies that rely on "incredible threats" (irrational behaviors in subgames that are never reached during standard evaluation). 
