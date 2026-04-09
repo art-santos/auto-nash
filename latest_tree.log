@@ -1,0 +1,3278 @@
+=== Tree Traversal Log for commit 58ebbd8 ===
+
+--- DRY RUN ---
+Node History: 
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+========================================
+
+Node History: 
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 0, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 0, 1, 1, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 1, 1, 1, 0, 1, 1, 1, 1
+Value Estimate: 0.0
+Action Priors: {1: 1.0, 0: 0.0}
+----------------------------------------
+Node History: 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 1, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 2
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 2, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 2, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 2, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 0, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 0, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 2
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 2, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 2, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 2, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 0, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 0, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 1, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 1, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 1, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 2, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 2, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 0, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 1, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 1, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 1, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 1, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 2
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 2, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 2, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 2, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 0, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 0, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 2
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 2, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 2, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 2, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 0, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 0, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 1, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 1, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 1, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 1, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 0, 2
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 0, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 1, 2
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 0
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 0, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+Node History: 2, 1, 0, 1
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
+--- DRY RUN ---
+Node History: 
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+========================================
+
+Node History: 
+Value Estimate: 0.0
+Action Priors: {0: 1.0, 1: 0.0}
+----------------------------------------
