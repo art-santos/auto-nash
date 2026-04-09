@@ -7,15 +7,20 @@ def evaluate_state(state):
     if 'C' not in legal_actions and legal_actions:
         default_action = legal_actions[0]
 
-    if not history:
-        if 'C' in legal_actions:
-            action_priors['C'] = 1.0
+    opponent_ever_defected = False
+    for round_data in history:
+        if round_data[1] == 'D':
+            opponent_ever_defected = True
+            break
+    
+    if opponent_ever_defected:
+        if 'D' in legal_actions:
+            action_priors['D'] = 1.0
         else:
             action_priors[default_action] = 1.0
     else:
-        opponent_last_action = history[-1][1]
-        if opponent_last_action in legal_actions:
-            action_priors[opponent_last_action] = 1.0
+        if 'C' in legal_actions:
+            action_priors['C'] = 1.0
         else:
             action_priors[default_action] = 1.0
     
