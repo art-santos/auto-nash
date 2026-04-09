@@ -16,8 +16,8 @@ def evaluate_state(state):
             action_priors[default_action] = 1.0
     else:
         # Parameters for Generalized Tit-for-Tat
-        N = 3 # Look back N rounds
-        K = 2 # Defect if opponent defected K or more times in the last N rounds
+        N = 4 # Look back N rounds (changed from 3)
+        K = 3 # Defect if opponent defected K or more times in the last N rounds (changed from 2)
 
         opponent_actions_in_window = [
             round_data[1] for round_data in history[-N:]
