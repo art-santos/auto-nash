@@ -2,6 +2,8 @@ import argparse
 import os
 import sys
 import time
+import threading
+import queue
 from rich.console import Console
 from dotenv import load_dotenv
 
@@ -10,10 +12,13 @@ import pyspiel
 
 from engine.orchestrator import Orchestrator, get_context_dashboard, ALGORITHMS_FILE
 from engine.llm import LLMClient
-from engine.evaluator import get_game_schema
 
 console = Console()
 
+class DummyConfig:
+    def __init__(self, description, code):
+        self.description = description
+        self.code = code
 
 def main():
     parser = argparse.ArgumentParser(description="Open Nash Autoresearch Loop")
@@ -41,7 +46,6 @@ def main():
     # 6.1 Component Initialization
     game_name = args.game
 
-    # Alias for the 100-round Iterated Prisoner's Dilemma (Phase 1 Benchmark - Approximate Eval)
     if game_name == "iterated_pd":
         actual_game_string = "turn_based_simultaneous_game(game=repeated_game(stage_game=matrix_pd(),num_repetitions=100))"
     else:
@@ -56,47 +60,50 @@ def main():
 
     orchestrator = Orchestrator(game, sample_state)
     llm = LLMClient()
-    schema = get_game_schema(game_name)
 
-    iteration = 0
-
-    # 6.2 & 6.4 The Autonomous Loop & Interruption Handling
-    try:
+    # --- LATENCY HIDING: Async Producer-Consumer Queue ---
+    batch_queue = queue.Queue(maxsize=3)
+    
+    def llm_worker():
+        """Background thread pre-fetches LLM generations while main thread computes OpenSpiel"""
         while True:
-            iteration += 1
-            console.print(f"\n[bold cyan]=== Iteration {iteration} ===[/bold cyan]")
-
-            # Step 1: Fetch TSV Context Dashboard
             dashboard = get_context_dashboard()
-
-            # Read current code
             try:
                 with open(ALGORITHMS_FILE, "r") as f:
                     current_code = f.read()
             except FileNotFoundError:
                 current_code = ""
 
-            # Step 2: Generate LLM Config (Phase 5)
-            console.print("[cyan]LLM generating heuristic...[/cyan]")
+            console.print("\n[dim cyan]Background Thread: Pre-fetching next batch from LLM API...[/dim cyan]")
             try:
-                config_batch = llm.generate_heuristic(
-                    game_name, dashboard, schema, current_code
-                )
+                experiments = llm.generate_heuristic(game_name, dashboard, current_code)
+                batch_queue.put(experiments)
             except Exception as e:
-                console.print(f"[bold red]LLM Error: {e}[/bold red]")
-                # If the API fails (e.g. rate limit), wait briefly before retrying
+                console.print(f"[dim red]Background LLM Error: {e}[/dim red]")
                 time.sleep(5)
-                continue
 
-            console.print(
-                f"[cyan]Generated a batch of {len(config_batch.experiments)} strategies![/cyan]"
-            )
+    # Start the LLM generation thread
+    worker_thread = threading.Thread(target=llm_worker, daemon=True)
+    worker_thread.start()
 
-            for idx, config in enumerate(config_batch.experiments):
-                console.print(
-                    f"\n[bold yellow]--- Evaluating Strategy {idx + 1} / {len(config_batch.experiments)} ---[/bold yellow]"
-                )
-                console.print(f"[dim]Description: {config.description}[/dim]")
+    iteration = 0
+
+    try:
+        while True:
+            iteration += 1
+            console.print(f"\n[bold cyan]=== Iteration {iteration} ===[/bold cyan]")
+            
+            # This line will only block if the background thread is still processing.
+            # If the queue has items, it pops instantly, hiding the API latency!
+            console.print("[dim cyan]Waiting for queued batch from LLM worker...[/dim cyan]")
+            experiments = batch_queue.get()
+            
+            console.print(f"[cyan]Received a batch of {len(experiments)} strategies![/cyan]")
+
+            for idx, exp_dict in enumerate(experiments):
+                console.print(f"\n[bold yellow]--- Evaluating Strategy {idx + 1} / {len(experiments)} ---[/bold yellow]")
+                
+                config = DummyConfig(exp_dict["description"], exp_dict["code"])
 
                 # 6.4 Ralph Loop Termination
                 if "<promise>NASH_FOUND</promise>" in config.description:
@@ -107,13 +114,13 @@ def main():
                         console.print(
                             f"[bold green]Verified! Exploitability {orchestrator.best_score} <= 0.001. Terminating loop.[/bold green]"
                         )
-                        break
+                        sys.exit(0)
                     else:
                         console.print(
                             f"[bold yellow]Warning: LLM claimed NASH_FOUND, but best score is {orchestrator.best_score}. Continuing...[/bold yellow]"
                         )
 
-                # Step 3, 4, 5, 6: Apply, Evaluate, Log, Reset (Phase 4 & 3)
+                # Step 3, 4, 5, 6: Apply, Evaluate, Log, Reset
                 score, status = orchestrator.apply_and_evaluate(config)
 
                 if status == "keep":
@@ -122,7 +129,7 @@ def main():
                     )
                 elif status == "discard":
                     console.print(
-                        f"[bold yellow]♻️ Discarded & Reset. Exploitability = {score} (Did not beat {orchestrator.best_score})[/bold yellow]"
+                        f"[bold yellow]♻️ Discarded & Reset. Exploitability = {score} (Best is {orchestrator.best_score})[/bold yellow]"
                     )
                 elif status == "crash":
                     console.print(
@@ -137,7 +144,6 @@ def main():
             f"[bold white]Best Exploitability Found: {orchestrator.best_score}[/bold white]"
         )
         sys.exit(0)
-
 
 if __name__ == "__main__":
     main()
