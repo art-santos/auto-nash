@@ -1,5 +1,7 @@
 # Open Nash Autoresearch
 
+> **An autonomous AI framework that iteratively discovers game-theoretic Nash Equilibria by writing, evaluating, and evolving Python heuristics in a continuous, stateless loop.**
+
 Open Nash is a fully autonomous Game Theory research framework. Instead of a brittle, hard-coded Python orchestrator managing an LLM via API calls, this repository runs a **true autoresearch architecture**. You delegate the entire research loop to an autonomous AI coding agent (like OpenCode, Claude Code, or Aider).
 
 The goal of the agent is to continuously modify a single heuristic function (`algorithms.py`) to discover strategies that minimize Exploitability in OpenSpiel environments, eventually arriving at an $\epsilon$-Nash Equilibrium.
