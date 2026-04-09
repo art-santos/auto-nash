@@ -27,10 +27,10 @@ class LLMClient:
             "for the given game, eventually reaching an epsilon-Nash Equilibrium (<= 0.001).\n"
             "You are completely stateless. Your only memory is the Context Dashboard provided below.\n"
             "You do NOT converse. You ONLY output the requested JSON configuration containing "
-            "your code and a short description.\n"
+            "a BATCH of diverse heuristic strategies.\n"
             "The loop will continually invoke you until you mathematically verify exploitability <= 0.001. "
             "When that happens, and ONLY then, you must output exactly `<promise>NASH_FOUND</promise>` "
-            "somewhere in your response (e.g., in the description field).\n\n"
+            "somewhere in your response (e.g., in the description field of one of your experiments).\n\n"
             "CRITICAL CODING RULES:\n"
             "1. The `code` field MUST contain standard, multi-line Python using standard indentation (\\n and spaces). Do NOT attempt to write single-line code or use semicolons.\n"
             "2. The `state` parameter is a pure Python dictionary, NOT an object. You must access properties using dictionary keys (e.g., `state['history']`, `state['legal_actions']`), NOT object attributes.\n"
@@ -48,10 +48,9 @@ class LLMClient:
 ```
 
 ### Instruction
-Read the environment state. If a previous run crashed, fix the error. If a previous run was discarded, 
-try a radically different mathematical approach. If a previous run was kept, refine it.
-Output a JSON configuration defining the `evaluate_state(state)` math code to minimize Exploitability.
-Make sure `evaluate_state` returns a tuple of `(value_estimate, action_priors)`.
+Read the environment state. Output a JSON configuration containing a BATCH of 3 to 5 radically different heuristic strategies (`evaluate_state(state)` functions) to minimize Exploitability.
+Batch generation allows us to explore the search space in parallel. Make sure each approach in the batch is mathematically distinct from the others.
+Make sure each `evaluate_state` returns a tuple of `(value_estimate, action_priors)`.
 """
 
         response = self.client.models.generate_content(

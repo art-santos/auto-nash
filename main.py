@@ -79,7 +79,7 @@ def main():
             # Step 2: Generate LLM Config (Phase 5)
             console.print("[cyan]LLM generating heuristic...[/cyan]")
             try:
-                config = llm.generate_heuristic(
+                config_batch = llm.generate_heuristic(
                     game_name, dashboard, schema, current_code
                 )
             except Exception as e:
@@ -88,42 +88,46 @@ def main():
                 time.sleep(5)
                 continue
 
-            console.print(f"[dim]Generated Description: {config.description}[/dim]")
-
-            # 6.4 Ralph Loop Termination
-            if "<promise>NASH_FOUND</promise>" in config.description:
-                console.print(
-                    "[bold green]🏆 LLM declared <promise>NASH_FOUND</promise>![/bold green]"
-                )
-                if orchestrator.best_score <= 0.001:
-                    console.print(
-                        f"[bold green]Verified! Exploitability {orchestrator.best_score} <= 0.001. Terminating loop.[/bold green]"
-                    )
-                    break
-                else:
-                    console.print(
-                        f"[bold yellow]Warning: LLM claimed NASH_FOUND, but best score is {orchestrator.best_score}. Continuing...[/bold yellow]"
-                    )
-
-            # Step 3, 4, 5, 6: Apply, Evaluate, Log, Reset (Phase 4 & 3)
-            # 6.3 Terminal Logging Setup
             console.print(
-                "[yellow]Evaluating new heuristic via Dry Run & MCTS...[/yellow]"
+                f"[cyan]Generated a batch of {len(config_batch.experiments)} strategies![/cyan]"
             )
-            score, status = orchestrator.apply_and_evaluate(config)
 
-            if status == "keep":
+            for idx, config in enumerate(config_batch.experiments):
                 console.print(
-                    f"[bold green]✅ Kept! New Best Exploitability = {score}[/bold green]"
+                    f"\n[bold yellow]--- Evaluating Strategy {idx + 1} / {len(config_batch.experiments)} ---[/bold yellow]"
                 )
-            elif status == "discard":
-                console.print(
-                    f"[bold yellow]♻️ Discarded & Reset. Exploitability = {score} (Did not beat {orchestrator.best_score})[/bold yellow]"
-                )
-            elif status == "crash":
-                console.print(
-                    f"[bold red]❌ Crashed & Reset. (See TSV for details)[/bold red]"
-                )
+                console.print(f"[dim]Description: {config.description}[/dim]")
+
+                # 6.4 Ralph Loop Termination
+                if "<promise>NASH_FOUND</promise>" in config.description:
+                    console.print(
+                        "[bold green]🏆 LLM declared <promise>NASH_FOUND</promise>![/bold green]"
+                    )
+                    if orchestrator.best_score <= 0.001:
+                        console.print(
+                            f"[bold green]Verified! Exploitability {orchestrator.best_score} <= 0.001. Terminating loop.[/bold green]"
+                        )
+                        break
+                    else:
+                        console.print(
+                            f"[bold yellow]Warning: LLM claimed NASH_FOUND, but best score is {orchestrator.best_score}. Continuing...[/bold yellow]"
+                        )
+
+                # Step 3, 4, 5, 6: Apply, Evaluate, Log, Reset (Phase 4 & 3)
+                score, status = orchestrator.apply_and_evaluate(config)
+
+                if status == "keep":
+                    console.print(
+                        f"[bold green]✅ Kept! New Best Exploitability = {score}[/bold green]"
+                    )
+                elif status == "discard":
+                    console.print(
+                        f"[bold yellow]♻️ Discarded & Reset. Exploitability = {score} (Did not beat {orchestrator.best_score})[/bold yellow]"
+                    )
+                elif status == "crash":
+                    console.print(
+                        f"[bold red]❌ Crashed & Reset. (See TSV for details)[/bold red]"
+                    )
 
     except KeyboardInterrupt:
         console.print(
