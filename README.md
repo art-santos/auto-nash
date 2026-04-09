@@ -13,6 +13,35 @@ The repository architecture is deliberately minimal. It uses the file system and
 - **`engine/evaluator.py`** — Read-only execution logic. This contains the `asteval` sandbox that safely parses the LLM's heuristic code and integrates it into OpenSpiel policies. 
 - **`program.md`** — The instructions for the agent. This markdown file tells the LLM exactly what its goals are, what files it can edit, how to run evaluations, and how to maintain the research loop indefinitely.
 
+## System Architecture
+
+The system avoids complex Python-based LLM orchestration in favor of a raw, file-based interaction model driven by a generic AI coding agent.
+
+```mermaid
+graph TD
+    A[AI Agent (e.g., OpenCode)] -->|Reads instructions| B(program.md)
+    A -->|1. Writes heuristic code| C[algorithms.py]
+    A -->|2. Commits changes| D[(Git Repository)]
+    A -->|3. Runs evaluation| E[evaluate.py]
+    
+    E -->|Executes Sandbox| F[engine/evaluator.py]
+    F -->|Plays against bots| G[OpenSpiel Engine]
+    G -->|Returns Exploitability| E
+    
+    E -->|Terminal Output| A
+    A -->|4. Logs result| H[results.tsv]
+    A -->|5. Keeps or Reverts| D
+```
+
+### The 5 Key Pillars
+1. **The Orchestrator (The AI Agent):** Driven entirely by the system prompt defined in `program.md`. It writes code, runs terminal commands, and manages Git autonomously.
+2. **The Target (`algorithms.py`):** The isolated mathematical heuristic function (`evaluate_state(state)`) that the agent iteratively rewrites and optimizes.
+3. **The Sandbox (`engine/evaluator.py`):** Uses `asteval` to safely parse the agent's generated code without allowing dangerous Python built-ins. It wraps the dictionary-based code into a formal OpenSpiel `Policy`.
+4. **The Engine (OpenSpiel):** Plays the wrapped policy against a pool of adversary bots (e.g., Always Defect, Tit-for-Tat, Random) across hundreds of rounds to empirically calculate the Approximate Exploitability.
+5. **State Management (Git & TSV):** 
+   - **Git** acts as the immediate rollback mechanism. If the agent's code crashes or underperforms, it executes `git reset --hard HEAD~1` to revert.
+   - **`results.tsv`** acts as the agent's persistent memory, allowing it to look at past mistakes and successes to decide its next mathematical approach.
+
 ## Quick Start
 
 **Requirements:** Python 3.10+
