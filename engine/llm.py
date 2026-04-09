@@ -1,53 +1,76 @@
 import os
 import json
-from pydantic import BaseModel, Field
 from google import genai
+from google.genai import types
+from pydantic import BaseModel
 
 
-class ExperimentConfig(BaseModel):
-    description: str = Field(
-        ..., description="A short text description of what this experiment tried."
-    )
-    code: str = Field(
-        ...,
-        description="The Python code containing the evaluate_state(state_tensor) function.",
-    )
+class LLMClient:
+    def __init__(self):
+        # Implicitly uses GEMINI_API_KEY from environment
+        self.client = genai.Client()
+        self.model_name = "gemini-2.5-flash"
 
+    def generate_heuristic(
+        self,
+        game_name: str,
+        context_dashboard: str,
+        schema: BaseModel,
+        current_code: str,
+    ):
+        """
+        Executes the Ralph Wiggum master prompt and enforces the provided Pydantic schema.
+        """
+        system_instruction = (
+            "You are an autonomous Game Theory Researcher operating in a Ralph Wiggum loop.\n"
+            "Your singular goal is to discover a heuristic function that minimizes Exploitability "
+            "for the given game, eventually reaching an epsilon-Nash Equilibrium (<= 0.001).\n"
+            "You are completely stateless. Your only memory is the Context Dashboard provided below.\n"
+            "You do NOT converse. You ONLY output the requested JSON configuration containing "
+            "your code and a short description.\n"
+            "The loop will continually invoke you until you mathematically verify exploitability <= 0.001. "
+            "When that happens, and ONLY then, you must output exactly `<promise>NASH_FOUND</promise>` "
+            "somewhere in your response (e.g., in the description field).\n\n"
+            "CRITICAL CODING RULES:\n"
+            "1. The `code` field MUST contain standard, multi-line Python using standard indentation (\\n and spaces). Do NOT attempt to write single-line code or use semicolons.\n"
+            "2. The `state` parameter is a pure Python dictionary, NOT an object. You must access properties using dictionary keys (e.g., `state['history']`, `state['legal_actions']`), NOT object attributes.\n"
+            "3. Do NOT use built-in functions like `getattr`, `hasattr`, `eval`, or `exec` as they are strictly forbidden in the sandbox."
+        )
 
-def generate_experiment(dashboard_context: str, current_code: str) -> ExperimentConfig:
-    """Uses Gemini to generate the next heuristic function to test."""
+        prompt = f"""
+### Game Target: {game_name}
 
-    api_key = os.environ.get("GEMINI_API_KEY")
-    if not api_key:
-        raise ValueError("GEMINI_API_KEY environment variable not set.")
+{context_dashboard}
 
-    client = genai.Client(api_key=api_key)
-
-    prompt = f"""
-You are an autonomous Game Theory Researcher.
-Your goal is to find a Nash Equilibrium for the game by writing a heuristic pruning function `evaluate_state(state_tensor)` that returns a float score for a given state.
-
-**The Infinite Clause:** NEVER STOP. Do not pause to ask the human. The human might be asleep. The loop runs until interrupted. Iterate infinitely.
-
-### Context Dashboard (Recent & Best Runs)
-{dashboard_context}
-
-### Current Code in algorithms.py
+### Current algorithms.py Code
 ```python
 {current_code}
 ```
 
-Analyze the dashboard and the current code. Output a JSON configuration defining the new heuristic math code to minimize Exploitability. Ensure the code is strictly valid Python and only uses basic math/numpy.
+### Instruction
+Read the environment state. If a previous run crashed, fix the error. If a previous run was discarded, 
+try a radically different mathematical approach. If a previous run was kept, refine it.
+Output a JSON configuration defining the `evaluate_state(state)` math code to minimize Exploitability.
+Make sure `evaluate_state` returns a tuple of `(value_estimate, action_priors)`.
 """
 
-    response = client.models.generate_content(
-        model="gemini-2.5-flash",
-        contents=prompt,
-        config={
-            "response_mime_type": "application/json",
-            "response_schema": ExperimentConfig,
-            "temperature": 0.7,
-        },
-    )
+        response = self.client.models.generate_content(
+            model=self.model_name,
+            contents=prompt,
+            config=types.GenerateContentConfig(
+                system_instruction=system_instruction,
+                response_mime_type="application/json",
+                response_schema=schema,
+                temperature=0.7,
+            ),
+        )
 
-    return ExperimentConfig.model_validate_json(response.text)
+        # Parse the JSON response into the Pydantic schema
+        try:
+            result_dict = json.loads(response.text)
+            validated_model = schema(**result_dict)
+            return validated_model
+        except Exception as e:
+            raise RuntimeError(
+                f"LLM output validation failed: {e}\nRaw output: {response.text}"
+            )
